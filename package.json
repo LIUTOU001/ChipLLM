@@ -1,0 +1,77 @@
+{
+  "name": "chipllm",
+  "version": "0.1.0",
+  "private": false,
+  "description": "ChipLLM - HDL intelligent lab bench for microelectronics teaching",
+  "author": "ChipLLM Project Team",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "npm run electron:dev",
+    "dev": "vite",
+    "build": "vite build",
+    "dist": "npm run build && electron-builder --win nsis",
+    "pack": "npm run build && electron-builder --win dir",
+    "test:rules": "node scripts/test/test-rules.cjs",
+    "test:circuit": "node scripts/test/test-circuit.cjs",
+    "test:evaluation": "node scripts/test/test-evaluation.cjs",
+    "test:knowledge": "node scripts/test/test-knowledge.cjs",
+    "test:history": "node scripts/test/test-history.cjs",
+    "test:practice-waveform": "node scripts/test/test-practice-waveform.cjs",
+    "electron:dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\""
+  },
+  "license": "MIT",
+  "build": {
+    "appId": "edu.scut.chipllm",
+    "productName": "ChipLLM",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "icon": "resources/icon.ico",
+      "target": "nsis"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "resources/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "tools/bin",
+        "to": "tools/bin"
+      },
+      {
+        "from": "tools/lib",
+        "to": "tools/lib"
+      },
+      {
+        "from": "tools/include",
+        "to": "tools/include"
+      },
+      {
+        "from": "tools/share",
+        "to": "tools/share"
+      }
+    ],
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "ChipLLM"
+    }
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "tesseract.js": "^5.1.1",
+    "vite": "^8.0.14",
+    "vue": "^3.5.35"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "electron": "^28.3.3",
+    "electron-builder": "^26.15.3",
+    "wait-on": "^9.0.10"
+  }
+}

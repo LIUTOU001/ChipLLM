@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+release/
+.electron-cache/
+
+# Bundled tool installers not needed in source control
+tools/*setup.exe
+tools/unins*.exe
+
+# Logs
+*.log
+chipllm-start.log
+logs/
+
+# Local assistant/editor state
+.codebuddy/
+
+# Windows shortcuts
+*.lnk
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak

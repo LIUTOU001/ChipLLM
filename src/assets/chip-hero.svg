@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Cinematic glowing semiconductor chip on a circuit board">
+  <defs>
+    <radialGradient id="spaceGlow" cx="58%" cy="36%" r="72%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.34"/>
+      <stop offset="34%" stop-color="#0f172a" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#02040a"/>
+    </radialGradient>
+    <linearGradient id="boardSurface" x1="4%" y1="8%" x2="94%" y2="96%">
+      <stop offset="0%" stop-color="#0f2734"/>
+      <stop offset="43%" stop-color="#06101c"/>
+      <stop offset="100%" stop-color="#02040a"/>
+    </linearGradient>
+    <linearGradient id="boardEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#164e63"/>
+      <stop offset="48%" stop-color="#082f49"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="cyanTrace" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="44%" stop-color="#67e8f9" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="goldTrace" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="52%" stop-color="#facc15" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="chipBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#102034"/>
+      <stop offset="55%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.17 0 0 0 0 0.94 0 0 0 0 0.86 0 0 0 0.9 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="deepShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="28" dy="44" stdDeviation="28" flood-color="#020617" flood-opacity="0.62"/>
+    </filter>
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <pattern id="microGrid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0v34" fill="none" stroke="#7dd3fc" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+    <style>
+      .rod { animation: rodPulse 2.7s ease-in-out infinite; transform-origin: center bottom; }
+      .rod:nth-of-type(2n) { animation-delay: .22s; }
+      .rod:nth-of-type(3n) { animation-delay: .48s; }
+      .rod:nth-of-type(5n) { animation-delay: .72s; }
+      .node { animation: nodePulse 3.4s ease-in-out infinite; }
+      .scan { animation: scanMove 4.8s ease-in-out infinite; }
+      @keyframes rodPulse {
+        0%, 100% { opacity: .46; transform: scaleY(.76); }
+        48% { opacity: 1; transform: scaleY(1.18); }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: .42; }
+        50% { opacity: 1; }
+      }
+      @keyframes scanMove {
+        0%, 100% { opacity: .12; transform: translateX(-180px); }
+        50% { opacity: .48; transform: translateX(180px); }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" rx="46" fill="#02040a"/>
+  <rect width="1200" height="720" rx="46" fill="url(#spaceGlow)"/>
+  <circle cx="620" cy="350" r="260" fill="#22d3ee" opacity="0.16" filter="url(#softBlur)"/>
+  <circle cx="830" cy="180" r="150" fill="#38bdf8" opacity="0.1" filter="url(#softBlur)"/>
+  <circle cx="465" cy="520" r="180" fill="#facc15" opacity="0.08" filter="url(#softBlur)"/>
+
+  <g opacity="0.46" filter="url(#glow)">
+    <path d="M54 600h256l86-72h118M930 116h170M90 180h194l68 52h112M1086 532H884l-62-50H700" fill="none" stroke="url(#cyanTrace)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M110 132v170M1040 138v178M196 604v-130M984 632v-176" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+    <circle class="node" cx="282" cy="180" r="7" fill="#67e8f9"/>
+    <circle class="node" cx="884" cy="532" r="7" fill="#67e8f9"/>
+    <circle class="node" cx="396" cy="528" r="6" fill="#facc15"/>
+  </g>
+
+  <g opacity="0.36" filter="url(#glow)" transform="translate(600 436) rotate(-9) skewX(-12) scale(1 .64)">
+    <path d="M-560 -322h1120M-544 -246h1088M-530 -170h1060M-514 214h1028M-456 294h912" stroke="#67e8f9" stroke-width="2" stroke-opacity="0.34" stroke-linecap="round"/>
+    <path d="M-520 -292v584M-392 -292v584M-264 -292v584M264 -292v584M392 -292v584M520 -292v584" stroke="#67e8f9" stroke-width="2" stroke-opacity="0.16" stroke-linecap="round"/>
+    <path d="M-548 -214h104l44 40h170M-548 164h126l58-46h154M548 -214H414l-48 42H194M548 166H404l-62-50H166" fill="none" stroke="url(#cyanTrace)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g filter="url(#deepShadow)" transform="translate(600 436) rotate(-9) skewX(-12) scale(1 .64)">
+    <rect x="-520" y="-292" width="1040" height="584" rx="56" fill="url(#boardEdge)" transform="translate(28 44)"/>
+    <rect x="-520" y="-292" width="1040" height="584" rx="56" fill="url(#boardSurface)" stroke="#22d3ee" stroke-opacity="0.68" stroke-width="4"/>
+    <rect x="-492" y="-264" width="984" height="528" rx="42" fill="url(#microGrid)" opacity="0.9"/>
+    <rect x="-484" y="-256" width="968" height="512" rx="40" fill="none" stroke="#67e8f9" stroke-opacity="0.28" stroke-width="2"/>
+
+    <g opacity="0.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-454 -238h92l36 34h86M-424 -210h58l22 20h72M-452 -146h74l32 30h92M-450 -14h86l44 38h86M-448 154h82l36-30h86M-412 230h126l44-40h86" fill="none" stroke="#67e8f9" stroke-width="2"/>
+      <path d="M454 -238h-92l-36 34h-86M424 -210h-58l-22 20h-72M452 -146h-74l-32 30h-92M450 -14h-86l-44 38h-86M448 154h-82l-36-30h-86M412 230H286l-44-40h-86" fill="none" stroke="#67e8f9" stroke-width="2"/>
+      <path d="M-316 -246v58l28 30v72M-260 -246v88M-204 -246v40l30 34v78M316 -246v58l-28 30v72M260 -246v88M204 -246v40l-30 34v78M-318 246v-58l32-30V86M318 246v-58l-32-30V86" fill="none" stroke="#22d3ee" stroke-width="2"/>
+      <path d="M-166 -210h66M-136 -188h92M-154 182h108M94 -210h92M104 -188h72M54 182h132M-362 20h72M292 20h72" fill="none" stroke="url(#goldTrace)" stroke-width="3"/>
+    </g>
+
+    <g opacity="0.7">
+      <rect x="-414" y="-232" width="28" height="8" rx="4" fill="#67e8f9"/>
+      <rect x="-370" y="-226" width="20" height="6" rx="3" fill="#facc15"/>
+      <rect x="350" y="-226" width="28" height="8" rx="4" fill="#67e8f9"/>
+      <rect x="394" y="-218" width="20" height="6" rx="3" fill="#facc15"/>
+      <rect x="-420" y="206" width="34" height="8" rx="4" fill="#67e8f9"/>
+      <rect x="386" y="204" width="34" height="8" rx="4" fill="#67e8f9"/>
+      <circle class="node" cx="-346" cy="-204" r="4" fill="#67e8f9"/>
+      <circle class="node" cx="-320" cy="24" r="4" fill="#67e8f9"/>
+      <circle class="node" cx="346" cy="-204" r="4" fill="#67e8f9"/>
+      <circle class="node" cx="320" cy="24" r="4" fill="#67e8f9"/>
+      <circle class="node" cx="-286" cy="158" r="4" fill="#facc15"/>
+      <circle class="node" cx="286" cy="158" r="4" fill="#facc15"/>
+    </g>
+
+    <g filter="url(#glow)" opacity="0.86" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-468 -184h206l56 54h138M-468 -84h138l42 42h114M-468 94h188l50-46h120M468 -184H250l-64 54H74M468 -54H272l-54 50H96M468 118H270l-64-54H84" stroke="url(#cyanTrace)" stroke-width="6" fill="none"/>
+      <path d="M-398 204h252l80-70h96M392 208H176l-88-76H-44M-286 -230v108M-182 -230v74M286 -230v112M372 -230v86" stroke="#67e8f9" stroke-width="5" fill="none" opacity="0.74"/>
+      <path d="M-230 -10h140M92 -10h150M-222 46h126M96 46h130M-194 -66h92M106 -66h108" stroke="url(#goldTrace)" stroke-width="5" fill="none"/>
+    </g>
+
+    <g opacity="0.86">
+      <circle class="node" cx="-402" cy="-184" r="8" fill="#67e8f9"/>
+      <circle class="node" cx="-330" cy="94" r="7" fill="#67e8f9"/>
+      <circle class="node" cx="390" cy="118" r="7" fill="#67e8f9"/>
+      <circle class="node" cx="286" cy="-230" r="6" fill="#facc15"/>
+      <circle class="node" cx="-182" cy="-230" r="6" fill="#facc15"/>
+      <circle class="node" cx="96" cy="46" r="5" fill="#facc15"/>
+    </g>
+
+    <g>
+      <rect x="-214" y="-156" width="428" height="312" rx="44" fill="#020617" stroke="#22d3ee" stroke-opacity="0.62" stroke-width="4" filter="url(#glow)"/>
+      <rect x="-168" y="-112" width="336" height="224" rx="28" fill="url(#chipBody)" stroke="#94a3b8" stroke-opacity="0.24" stroke-width="2"/>
+      <rect x="-122" y="-66" width="244" height="132" rx="18" fill="#06111f" opacity="0.96"/>
+      <path d="M-96 90h192" stroke="#facc15" stroke-opacity="0.72" stroke-width="5" stroke-linecap="round"/>
+
+      <g stroke="#67e8f9" stroke-width="10" stroke-linecap="round" opacity="0.78">
+        <path d="M-250 -110h42M-250 -66h42M-250 -22h42M-250 22h42M-250 66h42M-250 110h42"/>
+        <path d="M208 -110h42M208 -66h42M208 -22h42M208 22h42M208 66h42M208 110h42"/>
+        <path d="M-132 -194v42M-88 -194v42M-44 -194v42M0 -194v42M44 -194v42M88 -194v42M132 -194v42"/>
+        <path d="M-132 152v42M-88 152v42M-44 152v42M0 152v42M44 152v42M88 152v42M132 152v42"/>
+      </g>
+
+      <g fill="#67e8f9" opacity="0.82">
+        <circle cx="-78" cy="-40" r="6"/>
+        <circle cx="-36" cy="-40" r="6"/>
+        <circle cx="6" cy="-40" r="6"/>
+        <circle cx="48" cy="-40" r="6"/>
+        <circle cx="90" cy="-40" r="6"/>
+        <circle cx="-78" cy="0" r="6"/>
+        <circle cx="-36" cy="0" r="6"/>
+        <circle cx="6" cy="0" r="6"/>
+        <circle cx="48" cy="0" r="6"/>
+        <circle cx="90" cy="0" r="6"/>
+        <circle cx="-78" cy="40" r="6"/>
+        <circle cx="-36" cy="40" r="6"/>
+        <circle cx="6" cy="40" r="6"/>
+        <circle cx="48" cy="40" r="6"/>
+        <circle cx="90" cy="40" r="6"/>
+      </g>
+    </g>
+  </g>
+
+  <g filter="url(#glow)" stroke-linecap="round">
+    <path class="rod" d="M442 300V184" stroke="#67e8f9" stroke-width="4"/>
+    <path class="rod" d="M474 286V142" stroke="#67e8f9" stroke-width="4"/>
+    <path class="rod" d="M506 292V210" stroke="#facc15" stroke-width="3"/>
+    <path class="rod" d="M540 270V108" stroke="#67e8f9" stroke-width="5"/>
+    <path class="rod" d="M574 284V170" stroke="#67e8f9" stroke-width="4"/>
+    <path class="rod" d="M610 274V126" stroke="#facc15" stroke-width="3"/>
+    <path class="rod" d="M646 282V198" stroke="#67e8f9" stroke-width="4"/>
+    <path class="rod" d="M682 294V156" stroke="#67e8f9" stroke-width="5"/>
+    <path class="rod" d="M718 304V216" stroke="#facc15" stroke-width="3"/>
+    <path class="rod" d="M754 310V182" stroke="#67e8f9" stroke-width="4"/>
+  </g>
+
+  <g opacity="0.42">
+    <rect class="scan" x="350" y="110" width="160" height="480" rx="80" fill="#67e8f9" filter="url(#softBlur)"/>
+    <path d="M358 182L240 76M842 180l104-112M366 556l-126 86M842 538l118 78" stroke="#dffcff" stroke-opacity="0.22" stroke-width="2"/>
+  </g>
+</svg>

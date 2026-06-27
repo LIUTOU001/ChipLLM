@@ -1,5 +1,11 @@
 # ChipLLM
 
+## 🚀 Download / 下载安装
+
+**Windows installer:** [download/ChipLLM-3.0-Windows-Setup.exe](download/ChipLLM-3.0-Windows-Setup.exe)
+
+中文用户可以直接下载上面的安装包，双击安装即可。安装包较大，已通过 Git LFS 管理；如果 GitHub 文件页没有自动下载，请点击页面中的 **Download** 按钮。
+
 [中文介绍](docs/README.zh-CN.md) · [Changelog](CHANGELOG.md) · [Validation Report](docs/验证报告.md)
 
 ChipLLM is a desktop HDL learning assistant for microelectronics and digital logic courses. It brings Verilog generation, synthesizability diagnosis, graded practice, real simulation, waveform preview, course-material Q&A, and learning records into one classroom-friendly Electron application.
